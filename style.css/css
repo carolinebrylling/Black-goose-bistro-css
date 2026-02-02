@@ -24,4 +24,8 @@ dt strong {
 
 #info {color: cadetblue}
 
+#info p {font-style: italic;}
+
+.price {font-style: italic; color: grey;}
+
 
