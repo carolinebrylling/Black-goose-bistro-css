@@ -21,3 +21,7 @@ dt {
 dt strong {
     font-style: italic; color: tomato;
 }
+
+#info {color: cadetblue}
+
+
